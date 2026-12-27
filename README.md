@@ -1,40 +1,21 @@
-# Portfolio-website
-A personal portfolio website showcasing my projects, skills, and achievements. Built with modern web technologies for a clean and responsive design.
+# Chaitra Naik — Portfolio Website
 
-# 🌐 Chaitra Naik – Portfolio Website  
+An earlier static portfolio version containing a professional introduction, technical skills, project details and contact links.
 
-A personal portfolio website showcasing my *skills, projects, and achievements*.  
-Built with modern web technologies for a *clean, responsive, and professional design*.  
+## Run locally
 
----
+```bash
+git clone https://github.com/chaitranaik07/portfolio-website.git
+cd portfolio-website
+python -m http.server 8000 --bind 127.0.0.1
+```
 
-## 🔥 Features  
-- 📱 Fully responsive design (mobile, tablet, desktop)  
-- 🎨 Clean and modern UI/UX  
-- 💼 Projects showcase with live demos & source code  
-- 📜 About Me section with skills & achievements  
-- 📬 Contact form with email integration  
+Open http://localhost:8000. The project uses HTML and CSS with no build step.
 
----
+## Links
 
-## 🛠 Tech Stack  
-- *Frontend:* HTML, CSS, JavaScript  
-- *Styling:* Tailwind CSS / Bootstrap / Custom CSS  
-- *Hosting:* GitHub Pages / Vercel / Netlify  
- 
+- [Developer profile and repositories](https://github.com/chaitranaik07)
+- [Portfolio](https://chaitra-naik-portfolio.netlify.app/)
+- [LinkedIn](https://linkedin.com/in/chaitra-n0721)
 
----
-
-## 🚀 Live Demo  
-👉 [View Portfolio](https://chaitra-naik-portfolio.netlify.app/)    
-
----
-
-## 📬 Contact  
-If you’d like to connect, reach out via:  
-- ✉ Email: naikchaitra@gmail.com  
-- 💼 LinkedIn: [ Adarsh Patil ] (https://www.linkedin.com/in/chaitra-n-845b30269)   
-
----
-
-⭐ Don’t forget to *star* this repo if you like it!
+Several portfolio versions exist in this GitHub account; the repository connected to the live deployment has not been verified.
